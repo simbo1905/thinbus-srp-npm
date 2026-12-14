@@ -315,6 +315,12 @@ function srpServerFactory (N_base10, g_base10, k_base16) {
 
     var A = this.fromHex(Astr);
 
+    var ZERO = BigInteger.ZERO;
+
+    if (A.mod(this.N).equals(ZERO)) {
+      throw new Error("SRP6Exception bad client public value 'A' as A == 0 (mod N)");
+    }
+
     var Bstr = this.toHex(this.B);
 
     var u = this.computeU(Astr, Bstr);
