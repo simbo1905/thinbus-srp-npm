@@ -1,12 +1,12 @@
 {
   "name": "thinbus-srp",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Secure Remote Password SRP SRP6a implementation.",
   "main": "client.mjs",
   "type": "module",
   "files": [
     "client.mjs",
-    "server.mjs", 
+    "server.mjs",
     "browser.js",
     "README.md"
   ],
